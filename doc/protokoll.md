@@ -59,10 +59,11 @@ Werte für weitere Würfe / Funktionen
 |Wandtreffer|997|
 |Rand- / kein Treffer|998|
 |Next|999|
+|grauer Button (derzeit nicht verwendet. Nur Karella Dartscheibe)|992|
 
 Dartboard-IDs 900–999 sind im onion-server für [Bots](bot.md) reserviert.
 
-## Smart Dartboard Übersetzungstabelle 
+## Smartness Dartboard Übersetzungstabelle 
 Wir gehen davon aus, dass alle smarten Dartboards den selben Chip verwenden. Folgend die Auflistung mit denen wir es getestet haben:  
 - [x] Smartness Turbo Charger 4.0 Smart connect Dartboard[^1]  
 - [x] Sunflex Smart Tec[^2]  
@@ -100,9 +101,106 @@ Folgend die Übersetzungstabelle für unser Dartprogramm:
 |25|51     |  125||2x25|52   |225||
 |NEXT |65   |999|
 
+## Karella 
+
+Name des Bluetoothchips: `SDB-BT`
+UUID: `0000fff1-0000-1000-8000-00805f9b34fb`
+
+| Feld | Dartboard value (hex) | Für Server |
+|---|---|---|
+| Single außen 1 | 000c0100 | 101 |
+| Single außen 2 | 000c0200 | 102 |
+| Single außen 3 | 000c0300 | 103 |
+| Single außen 4 | 000c0400 | 104 |
+| Single außen 5 | 000c0500 | 105 |
+| Single außen 6 | 000c0600 | 106 |
+| Single außen 7 | 000c0700 | 107 |
+| Single außen 8 | 000c0800 | 108 |
+| Single außen 9 | 000c0900 | 109 |
+| Single außen 10 | 000c0001 | 110 |
+| Single außen 11 | 000c0101 | 111 |
+| Single außen 12 | 000c0201 | 112 |
+| Single außen 13 | 000c0301 | 113 |
+| Single außen 14 | 000c0401 | 114 |
+| Single außen 15 | 000c0501 | 115 |
+| Single außen 16 | 000c0601 | 116 |
+| Single außen 17 | 000c0701 | 117 |
+| Single außen 18 | 000c0801 | 118 |
+| Single außen 19 | 000c0901 | 119 |
+| Single außen 20 | 000c0002 | 120 |
+| Single innen 1 | 000a0100 | 101 |
+| Single innen 2 | 000a0200 | 102 |
+| Single innen 3 | 000a0300 | 103 |
+| Single innen 4 | 000a0400 | 104 |
+| Single innen 5 | 000a0500 | 105 |
+| Single innen 6 | 000a0600 | 106 |
+| Single innen 7 | 000a0700 | 107 |
+| Single innen 8 | 000a0800 | 108 |
+| Single innen 9 | 000a0900 | 109 |
+| Single innen 10 | 000a0001 | 110 |
+| Single innen 11 | 000a0101 | 111 |
+| Single innen 12 | 000a0201 | 112 |
+| Single innen 13 | 000a0301 | 113 |
+| Single innen 14 | 000a0401 | 114 |
+| Single innen 15 | 000a0501 | 115 |
+| Single innen 16 | 000a0601 | 116 |
+| Single innen 17 | 000a0701 | 117 |
+| Single innen 18 | 000a0801 | 118 |
+| Single innen 19 | 000a0901 | 119 |
+| Single innen 20 | 000a0002 | 120 |
+| Double 1 | 000d0100 | 201 |
+| Double 2 | 000d0200 | 202 |
+| Double 3 | 000d0300 | 203 |
+| Double 4 | 000d0400 | 204 |
+| Double 5 | 000d0500 | 205 |
+| Double 6 | 000d0600 | 206 |
+| Double 7 | 000d0700 | 207 |
+| Double 8 | 000d0800 | 208 |
+| Double 9 | 000d0900 | 209 |
+| Double 10 | 000d0001 | 210 |
+| Double 11 | 000d0101 | 211 |
+| Double 12 | 000d0201 | 212 |
+| Double 13 | 000d0301 | 213 |
+| Double 14 | 000d0401 | 214 |
+| Double 15 | 000d0501 | 215 |
+| Double 16 | 000d0601 | 216 |
+| Double 17 | 000d0701 | 217 |
+| Double 18 | 000d0801 | 218 |
+| Double 19 | 000d0901 | 219 |
+| Double 20 | 000d0002 | 220 |
+| Triple 1 | 000b0100 | 301 |
+| Triple 2 | 000b0200 | 302 |
+| Triple 3 | 000b0300 | 303 |
+| Triple 4 | 000b0400 | 304 |
+| Triple 5 | 000b0500 | 305 |
+| Triple 6 | 000b0600 | 306 |
+| Triple 7 | 000b0700 | 307 |
+| Triple 8 | 000b0800 | 308 |
+| Triple 9 | 000b0900 | 309 |
+| Triple 10 | 000b0001 | 310 |
+| Triple 11 | 000b0101 | 311 |
+| Triple 12 | 000b0201 | 312 |
+| Triple 13 | 000b0301 | 313 |
+| Triple 14 | 000b0401 | 314 |
+| Triple 15 | 000b0501 | 315 |
+| Triple 16 | 000b0601 | 316 |
+| Triple 17 | 000b0701 | 317 |
+| Triple 18 | 000b0801 | 318 |
+| Triple 19 | 000b0901 | 319 |
+| Triple 20 | 000b0002 | 320 |
+| Bull | 000c000e | 125 |
+| Bullseye | 000d000f | 225 |
+| Großer roter Knopf | 000000ff | 999 |
+| Großer roter Knopf (Vorpaket, wird ignoriert) | 000000ee | – |
+| Kleiner grauer Knopf (oben und unten) | 000000dd | 992 |
+| Kleiner grauer Knopf Option/Back | – (sendet nichts) | – |
+
+
 [^1]: Smartness Turbo Charger 4.0  
 https://shop.carromco.com/shop/dartboards/smart-connect-dartboard-turbo-charger-4-0/
 [^2]: Sunflex Smart Tec Dartscheibe:  
 https://www.amazon.de/Sunflex-Dartscheibe-Smart-elektronische-Ersatzspitzen/dp/B07X1TMMX4
 [^3]: Smartness Arcadia 4.0  
 https://shop.carromco.com/shop/dartboards/smart-connect-dartboard-arcadia-4-0/  
+[^4]: Karella Dartautomat CB-Smart
+https://amzn.eu/d/0iVyZrbP
